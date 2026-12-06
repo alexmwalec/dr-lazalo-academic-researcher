@@ -7,7 +7,7 @@ const Sidebar = () => {
   const socialLinks = [
     {
       name: "Google Scholar",
-      icon: <SiGooglescholar className="text-[#4285F4] text-xl flex-shrink-0 w-5" />,
+      icon: <SiGooglescholar className="text-[#42d85F4] text-xl flex-shrink-0 w-5" />,
       url: "https://scholar.google.com/citations?hl=en&user=5BMNX2sAAAAJ",
     },
     {
@@ -45,7 +45,7 @@ const Sidebar = () => {
 
       <div className="mt-4 lg:mt-5 text-center lg:text-left w-full px-2 lg:px-0">
         <h2 className="text-xl sm:text-xl font-semibold  mb-3 leading-snug">
-                  Mayeso Chinseu Lazaro
+                Dr Mayeso Chinseu Lazaro
         </h2>
 
         <p className="text-gray-700 mt-2 text-base ">
